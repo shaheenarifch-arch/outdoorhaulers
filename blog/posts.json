@@ -187,5 +187,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.56
+  },
+  {
+    "keyword": "best loading ramp for e-bike racks",
+    "title": "Best Loading Ramp for E-Bike Racks: Options Compared",
+    "description": "Compare the best loading ramp for e-bike racks, from a foldable standalone ramp to racks with built-in ramps, plus selection criteria and key checks.",
+    "file": "best-loading-ramp-for-e-bike-racks.html",
+    "date": "2026-12-06",
+    "archetype": "best_products",
+    "archetype_confidence": 0.78,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 8.68
   }
 ]
