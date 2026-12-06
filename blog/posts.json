@@ -173,5 +173,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.97
+  },
+  {
+    "keyword": "best bike rack for SUV",
+    "title": "Best Bike Rack for SUV: Hitch and Roof Options",
+    "description": "Looking for the best bike rack for SUV? Compare hitch and roof options by bike count, weight capacity and receiver size before you choose one.",
+    "file": "best-bike-rack-for-suv.html",
+    "date": "2026-12-06",
+    "archetype": "best_products",
+    "archetype_confidence": 0.97,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.56
   }
 ]
