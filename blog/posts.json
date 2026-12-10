@@ -201,5 +201,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 8.68
+  },
+  {
+    "keyword": "how to choose a hitch bike rack for heavy e-bikes",
+    "title": "How to Choose a Hitch Bike Rack for Heavy E-Bikes",
+    "description": "Learn how to choose a hitch bike rack for heavy e-bikes: check bike weight, hitch limits, capacity per bike, ramps and clearance before you buy.",
+    "file": "how-to-choose-a-hitch-bike-rack-for-heavy-e-bikes.html",
+    "date": "2026-12-10",
+    "archetype": "how_to",
+    "archetype_confidence": 0.59,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
