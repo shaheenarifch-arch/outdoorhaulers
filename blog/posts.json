@@ -215,5 +215,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "how to install trailer hitch on crossover SUV",
+    "title": "How to Install Trailer Hitch on Crossover SUV: Guide",
+    "description": "Learn how to install trailer hitch on crossover SUV: hitch classes, tongue weight, wiring, torque checks, and when to hire a pro instead of DIY.",
+    "file": "how-to-install-trailer-hitch-on-crossover-suv.html",
+    "date": "2026-12-14",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.6,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.4
   }
 ]
