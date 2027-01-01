@@ -16,3 +16,9 @@ Free Newsletter Setup (Google Sheets):
 sheets.google.com > New Sheet
 Extensions > Apps Script > paste script from newsletter-setup.md
 Deploy Web App > copy URL to GOOGLE_SHEET_URL in index.html
+
+
+Look and tools (Dec 2026)
+- assets/look.css and tools/apply_look.py give every page the same header, font and colors. New pages get them from the Product carousel workflow. When you change look.css, raise the ?v= number in the pages and in tools/apply_look.py so Cloudflare serves the new file.
+- The rack finder on the home page reads each rack's limits from the data- attributes on its card: data-n (bikes), data-per (lb per bike), data-tot (lb total), data-tire (widest tire in inches, 0 = not listed), data-ramp, data-rv (lb allowed behind an RV, 0 = not listed), data-rec (hitch openings) and data-p (price). Copy them from the store page. Never guess a limit.
+- gear.html (/gear) lists every product.

@@ -1,0 +1,37 @@
+/* OutdoorHaulers shared look. Loaded last on every page. Help: README.md */
+@font-face{font-family:Familjen;src:url(/assets/fonts/familjen.woff2?v=1) format("woff2");font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--text:#14231d;--ink:#14231d;--muted:#46564f;--bg:#fff;--card:#fff;--soft:#e8eff3;--line:#cfd9de;--accent:#a83c0c;--accent2:#a83c0c;--accent-fg:#fff;--accent-text:#a83c0c;--forest:#18372e;--deep:#18372e;--orange:#a83c0c;--shadow:none}
+html{scroll-padding-top:84px}
+body{margin:0;background:#fff!important;color:#14231d!important;font-family:Familjen,"Helvetica Neue",Arial,sans-serif!important;font-size:18px;overflow-x:clip}
+button,input,select{font-family:inherit}
+h1,h2,h3{font-family:Familjen,"Helvetica Neue",Arial,sans-serif!important;font-weight:700;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a83c0c;outline-offset:3px}
+.oh{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:66px;padding-inline:clamp(16px,3.4vw,52px);background:#18372e;color:#fff}
+.oh a{color:#fff;text-decoration:none}.oh .logo{display:flex;align-items:center;gap:10px;font-size:1.4rem;font-weight:700;letter-spacing:-.02em}.oh .logo img{width:34px;height:34px;border-radius:7px;display:block}
+.oh nav{display:flex;gap:26px;font-size:17px;font-weight:600}.oh nav a{padding:10px 0}.oh nav a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}
+.oh details{display:none;position:relative}.oh summary{list-style:none;cursor:pointer;padding:10px 16px;border:1px solid #8ba79c;border-radius:6px;font-weight:600}.oh summary::-webkit-details-marker{display:none}
+.oh details div{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:240px;padding:8px;background:#fff;border-radius:8px;box-shadow:0 16px 40px rgba(0,0,0,.28)}.oh details div a{color:#14231d;padding:13px 14px;font-weight:600}
+@media(max-width:900px){.oh nav{display:none}.oh details{display:block}}
+/* older page layouts */
+main img{max-width:100%}
+.site-shell .article-card{background:#fff;border:0!important;box-shadow:none!important;padding-inline:0}
+main article a:not([class]),body>main:not([class]) p a:not([class]),body>main:not([class]) li a:not([class]){color:#97350a}
+body>main>article,.legal-page{font-size:18px}
+section:has(>h2[id^="quick-answer"]){border:0!important;background:#e8eff3!important;border-radius:8px!important}
+.gv-tag{background:#e8eff3!important;color:#14231d!important;border-radius:5px!important;letter-spacing:0!important}
+.hero-image,.hero-image>div{box-shadow:none!important;border-radius:8px!important}
+.pick{box-shadow:none!important;border-radius:8px!important}.pick-cta{border-radius:6px!important}
+.toc>strong,.toc>b,.toc summary,.toc h2{color:#14231d}
+.footer,.fs-footer{background:#18372e!important;color:#d3ded9!important;border-top:0!important;margin-top:0!important}
+.footer a,.fs-footer a{color:#fff}.footer h2,.footer .brand,.fs-footer .fs-title,.footer .fs-title{color:#fff!important}
+.fs-nl button{background:#a83c0c!important;color:#fff!important;border-radius:6px!important}.fs-nl input[type=email]{border-radius:6px!important}
+.footer{padding:44px clamp(16px,3.4vw,52px) 20px;font-size:16px;line-height:1.5}.footer .wrap{max-width:none;margin:0;padding:0;width:auto}
+.footgrid{display:grid;gap:30px;padding-top:28px;border-top:1px solid #3b5c51}@media(min-width:760px){.footgrid{grid-template-columns:1.6fr repeat(3,1fr)}}
+.footgrid h2{font-size:1.1rem;margin:0 0 10px;letter-spacing:0}.footgrid div>a:not(.brand){display:block;padding:6px 0;text-decoration:none}.footer a:hover{text-decoration:underline}.footgrid .brand{font-size:1.35rem;font-weight:700;text-decoration:none}.footgrid p{max-width:44ch;margin:10px 0}
+.footer .fine{margin-top:26px;padding-top:18px;border-top:1px solid #3b5c51;font-size:15px;color:#d3ded9;max-width:none}.footer .legal-links{justify-content:flex-start!important;font-size:15px!important}.footer .powered{display:none}
+.footer .fs-strip{padding-bottom:26px!important;border:0!important}
+@media(max-width:700px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* leftovers from older page templates */
+main .answer{background:#e8eff3!important;border:0!important;border-radius:8px!important}
+main:not(.hm):not(.gp) a[class*="btn"],main:not(.hm):not(.gp) a[class*="button"],main a.home{background:#a83c0c!important;color:#fff!important;border-radius:6px!important}
