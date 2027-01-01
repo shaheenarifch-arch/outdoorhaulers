@@ -1,4 +1,5 @@
 """Gives every page the shared OutdoorHaulers look: the stylesheet link and the site header.
+It also turns "View at STORE" on product links into "Buy".
 Safe to run again. Runs in .github/workflows/product-carousel.yml, so new blog posts get it too.
 Help: https://docs.github.com/actions"""
 import pathlib, re
@@ -13,6 +14,10 @@ if __name__ == "__main__":
         if any(x.startswith(".") for x in p.parts) or p.name.startswith("google"):
             continue
         s = p.read_text(encoding="utf-8")
+        b = re.sub(r"View (?:at|on) (?:OUTFITR|VEVOR|Himiway|Redodo)(?: Affiliate Program)?(?=\s*(?:[→›»]\s*)?<)", "Buy", s)
+        if b != s:
+            s = b
+            p.write_text(s, encoding="utf-8")
         if 'http-equiv="refresh"' in s or "<body" not in s or "look.css" in s:
             continue
         s = s.replace("</head>", CSS + "\n</head>", 1)
